@@ -3,8 +3,8 @@
 <p align="center">📍 Ambala, Haryana, India</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/chirag-kapoor-92019524b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://chirag-kapoor-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:kapoorchirag424@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -69,8 +69,8 @@ Explainable crop-risk prediction on 114 years of Indian agricultural data.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=chiragkapoor1711&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiragkapoor1711&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
 ---
